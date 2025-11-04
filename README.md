@@ -9,7 +9,6 @@ ToQuiz est une application mobile développée avec Flutter qui propose des quiz
 - 👥 **Système d'amis** - Ajoute et gère tes amis
 - 🏆 **Classements** - Suis ta progression dans le leaderboard
 - 🎖️ **Badges et Récompenses** - Débloque des succès
-- 📊 **Historique** - Consulte tes parties précédentes
 - 🔐 **Authentification sécurisée** - Connexion et inscription
 - 📧 **Récupération de mot de passe** - Système OTP par email
 
@@ -215,11 +214,7 @@ L'application suit une architecture modulaire avec :
 3. **Build échoue**
    - Lancer `flutter clean`
    - Relancer `flutter pub get`
-
-## 📄 Licence
-
-Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
-
+     
 ## 👨‍💻 Auteur
 
 **ToslinRazafy**
